@@ -1,0 +1,14 @@
+{
+  "name": "digital-shredder",
+  "version": "0.1",
+  "description": "",
+  "bin": {
+    "digital-shredder": "bin/shred.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "DeceitfulDragon",
+  "license": "MIT"
+}
